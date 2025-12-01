@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Problem Statement 1</title>
+    <link type="text/css" rel="stylesheet" href="../problem_statement1/problem_statement1.css">
+    <h1>KOLLI JANANI REDDY</h1>
+    <h2>ID-2500030435</h2>
+    <h1>Electicity Bill Calculator</h1>
+    <h3>Current Tariff Slabs</h3>
+    <table border="1">
+           <tr>
+            <th>Units</th>
+            <th>Rates per Unit</th>
+           </tr>
+           <tr>
+            <td>0-100</td>
+            <td>5</td>
+           </tr>
+           <tr>
+           <td>101-200</td>
+           <td>7</td>
+           </tr>
+           <tr>
+            <td>201 and Above</td>
+            <td>10</td>
+           </tr>
+    </table>
+     <form>
+            <label>Enter Units Consumed:</label>
+            <input type="number" id="units">
+            <input type="button" value="Calculate" onclick="calculateBill()">
+     </form>
+      <h3 id="result">Total Electricity Bill: Rs. _</h3>
+</head>
+<body>
+    <script src="../problem_statement1/problem_statement.js"></script>
+</body>
+</html>
